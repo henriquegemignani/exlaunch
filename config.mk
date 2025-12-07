@@ -13,7 +13,7 @@ PROGRAM_ID := 010019a01e2f2000
 ELF_EXTRACT :=
 
 # Python command to use. Must be Python 3.4+.
-PYTHON := python3
+PYTHON := uv run
 
 # JSON to use to make .npdm
 NPDM_JSON := qlaunch.json

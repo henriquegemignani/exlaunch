@@ -1,3 +1,9 @@
+# /// script
+# requires-python = ">=3.4"
+# dependencies = [
+#   "ftputil",
+# ]
+# ///
 #!/usr/bin/env python3
 
 import ftplib
